@@ -1,0 +1,4 @@
+project_id = "rumzrgjyjuojtaufmlhn"
+
+[functions.analyze-messages]
+verify_jwt = false
